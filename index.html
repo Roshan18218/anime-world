@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Video Interface</title>
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="project18.css">
+</head>
+<body>
+
+    <!-- Interface Overlay (Disappears after 1.5s) -->
+    <div id="interface-overlay">
+        <h1 id="brand-name">ONE PIECE WORLD</h1>
+    </div>
+
+    <!-- Main Content (Hidden initially, fades in) -->
+    <div id="main-content" class="hidden">
+        <h2>Explore the Gallery</h2>
+        <p>Click a card to flip, watch the video, and read the info.</p>
+        
+        <div class="gallery-container">
+            
+            <!-- Card 1 -->
+            <div class="flip-card" onclick="handleCardClick(this)">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="/static/luf.webp" alt="Nature">
+                        <p>Click to View</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <video controls>
+                            <!-- Replace with your actual video file -->
+                            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                        <h3>Luffy</h3>
+                        <p>As long as I live, there are infinite chances”</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flip-card" onclick="handleCardClick(this)">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="/static/Zor.webp" alt="River">
+                        <p>Click to View</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <!-- YouTube can't be played with <video src=> (needs an mp4 source or embed). -->
+                        <div class="video-wrap">
+                            <iframe
+                                src="https://www.youtube.com/embed/Zuu6ClXRabE"
+                                title="Mountain River"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <h3>Mountain River</h3>
+                        <p>No tree, it is said, can grow to heaven unless its roots reach down to hell.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flip-card" onclick="handleCardClick(this)">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="/static/robi.webp" alt="Waterfall">
+                        <p>Click to View</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <video controls>
+                            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                        <h3>Nico Robin</h3>
+                        <p>Fools who don't respect the past are doomed to repeat it.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="flip-card" onclick="handleCardClick(this)">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="/static/nanmi.webp" alt="LUFFY">
+                        <p>Click to View</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <video controls>
+                            <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                        <h3>Nami</h3>
+                        <p>Life is like a pencil that will surely run out, but will leave the beautiful writing of life.</p>
+                    </div>
+                </div>
+            </div>
+
+       > </div>
+    </div>
+
+    <!-- Link to the JS file -->
+    <script src="project18.js"></script>
+</body>
+</html>
